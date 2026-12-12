@@ -30,14 +30,7 @@ PostgreSQL, MongoDB, Git, GitHub, Docker, Linux, VS Code
 
 ## Featured Projects
 
-### NeuraBid
-
-Real-Time High-Concurrency Auction Platform. Architecting low-latency state synchronization, strict transactional consistency, and fault-tolerant event processing under extreme traffic spikes.
-
-<img width="1600" height="919" alt="image" src="https://github.com/user-attachments/assets/dbdd33a9-0c84-403c-ad59-9d02b7277507" />
-
-
----
+NA
 
 ## Connect with Me
 
